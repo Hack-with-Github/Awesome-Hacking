@@ -74,6 +74,7 @@ Repository | Description
 Repository | Description
 ---- | ----
 [AI Security](https://github.com/DeepSpaceHarbor/Awesome-AI-Security) | Curated list of AI security resources
+[Alpine SecDB Container CVE MCP](https://github.com/theluckystrike/alpine-secdb-container-cve-mcp) | Live Alpine Linux SecDB container CVE feeds and fixed apk package version lookups over MCP
 [Annual Security Reports](https://github.com/jacobdjwilson/awesome-annual-security-reports) | Cybersecurity trends, insights, and challenges from annual reports
 [API Security Checklist](https://github.com/shieldfy/API-Security-Checklist) | Checklist of the most important security countermeasures when designing, testing, and releasing your API
 [APT Notes](https://github.com/kbandla/APTnotes) | Various public documents, whitepapers and articles about APT campaigns
