@@ -67,7 +67,7 @@ Repository | Description
 [Vehicle Security](https://github.com/jaredthecoder/awesome-vehicle-security) | List of resources for learning about vehicle security and car hacking
 [Web Hacking](https://github.com/infoslack/awesome-web-hacking) | List of web application security
 [Web3 Security](https://github.com/Anugrahsr/Awesome-web3-Security) | A curated list of web3 Security materials and resources For Pentesters and Bug Hunters.
-[YARA](https://github.com/InQuest/awesome-yara) | List of awesome YARA rules, tools, and people
+[YARA](https://github.com/pedramamini/awesome-yara) | List of awesome YARA rules, tools, and people
 
 ## Other Useful Repositories
 
@@ -97,7 +97,7 @@ Repository | Description
 [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings) | List of useful payloads and bypass for Web Application Security and Pentest/CTF
 [Pentest Wiki](https://github.com/nixawk/pentest-wiki) | A free online security knowledge library for pentesters / researchers
 [Probable Wordlists](https://github.com/berzerk0/Probable-Wordlists) | Wordlists sorted by probability originally created for password generation and testing
-[Red Team Physical Tools](https://github.com/DavidProbinsky/RedTeam-Physical-Tools) | Curated list of tools for physical security, red teaming, and tactical covert entry
+[Red Team Physical Tools](https://github.com/RedTeamVip/RedTeam-Physical-Tools) | Curated list of tools for physical security, red teaming, and tactical covert entry
 [Reverse Engineering](https://github.com/onethawt/reverseengineering-reading-list) | List of Reverse Engineering articles, books, and papers
 [RFSec-ToolKit](https://github.com/cn0xroot/RFSec-ToolKit) | Collection of Radio Frequency Communication Protocol Hacktools
 [Security Cheatsheets](https://github.com/OWASP/CheatSheetSeries) | OWASP Cheat Sheet Series for application security
